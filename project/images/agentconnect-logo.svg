@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+  <title id="title">AgentConnect Ghana logo</title>
+  <desc id="description">A golden roof above a navy home, with two connected green location points.</desc>
+  <circle cx="64" cy="64" r="60" fill="#F7F5EF"/>
+  <path d="M22 58 64 25l42 33" fill="none" stroke="#F2B84B" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+  <path d="M34 57v43h60V57L64 34 34 57Z" fill="#17324D"/>
+  <path d="M55 100V74a9 9 0 0 1 18 0v26" fill="#F7F5EF"/>
+  <path d="M44 62h9" fill="none" stroke="#F7F5EF" stroke-linecap="round" stroke-width="5"/>
+  <path d="M84 62h-9" fill="none" stroke="#F7F5EF" stroke-linecap="round" stroke-width="5"/>
+  <circle cx="45" cy="62" r="7" fill="#217A66" stroke="#F7F5EF" stroke-width="3"/>
+  <circle cx="83" cy="62" r="7" fill="#217A66" stroke="#F7F5EF" stroke-width="3"/>
+</svg>
