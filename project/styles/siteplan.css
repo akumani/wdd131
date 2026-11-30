@@ -6,6 +6,7 @@
     --ink: #263746;
     --card: #fff;
     --line: #b8d7e8;
+    --font-sans: "Inter", "Segoe UI", Arial, sans-serif;
 }
 
 * {
@@ -16,7 +17,7 @@ body {
     margin: 0;
     background: var(--pale-blue);
     color: var(--ink);
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--font-sans);
     line-height: 1.65;
 }
 
@@ -38,7 +39,7 @@ body {
 
 .eyebrow {
     margin: 0;
-    color: var(--sky-blue);
+    color: #9edcff;
     font-size: 0.8rem;
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -48,7 +49,7 @@ body {
 h1,
 h2,
 figcaption {
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: var(--font-sans);
 }
 
 h1 {
@@ -149,12 +150,8 @@ code {
 
 .heading-sample {
     color: var(--deep-blue);
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: var(--font-sans);
     font-size: 1.15rem;
-}
-
-.body-sample {
-    font-family: Arial, Helvetica, sans-serif;
 }
 
 .wireframe-grid {

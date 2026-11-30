@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse sample rental rooms and homes and filter listings by area, monthly rent, and property type.">
+    <meta name="author" content="Akumani Edem">
+    <title>Find a Home | AgentConnect Ghana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/agentconnect-logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/site.css">
+    <script src="scripts/site.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="AgentConnect Ghana home"><img src="images/agentconnect-logo.svg" alt=""><span>AgentConnect <small>GHANA</small></span></a>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+            <nav id="primary-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="listings.html" aria-current="page">Find a home</a></li>
+                    <li><a href="landlords.html">List a property</a></li>
+                    <li><a href="agreement.html">Agreement</a></li>
+                    <li><a href="tips.html">Rental tips</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <section class="page-intro">
+            <p class="eyebrow">Find your next home</p>
+            <h1>Homes for rent</h1>
+            <p>Explore the details, compare your options, and contact the property owner to confirm availability.</p>
+        </section>
+        <p class="demo-notice">These are sample listings for a class project—not verified rental offers. Visit and confirm a property before paying any money.</p>
+
+        <form class="filter-panel" id="listing-filters">
+            <label>
+                Area or neighborhood
+                <input type="search" name="location" placeholder="For example, Madina">
+            </label>
+            <label>
+                Property type
+                <select name="type">
+                    <option value="">Any type</option>
+                    <option value="single-room">Single room</option>
+                    <option value="chamber-hall">Chamber and hall</option>
+                    <option value="apartment">Apartment</option>
+                    <option value="house">House</option>
+                </select>
+            </label>
+            <label>
+                Maximum monthly rent (GH₵)
+                <input type="number" name="maxRent" min="0" step="100" placeholder="Any price">
+            </label>
+            <button class="button button-primary" type="submit">Apply filters</button>
+            <button class="button button-outline" id="clear-filters" type="button">Clear</button>
+        </form>
+
+        <div class="results-heading">
+            <h2>Available properties</h2>
+            <p id="listing-count" aria-live="polite"></p>
+        </div>
+        <div class="listing-grid" id="all-listings" aria-live="polite"></div>
+        <p class="empty-state" id="empty-listings" hidden>No homes match those filters yet. Try a different area or clear your filters.</p>
+        <p class="storage-note">Properties submitted from this demo are saved only in this browser and are not published to a real listing service.</p>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="brand brand-footer" href="index.html"><img src="images/agentconnect-logo.svg" alt="" loading="lazy" decoding="async"><span>AgentConnect <small>GHANA</small></span></a>
+            <p>Helping agents connect with a place to call home.</p>
+            <p class="footer-meta">© <span data-current-year></span> AgentConnect Ghana · <a href="siteplan.html">Project site plan</a></p>
+        </div>
+    </footer>
+</body>
+</html>

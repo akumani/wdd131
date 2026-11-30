@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prepare a draft rental terms summary for a tenant and landlord to discuss in Ghana.">
+    <meta name="author" content="Akumani Edem">
+    <title>Tenancy Agreement | AgentConnect Ghana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/agentconnect-logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/site.css">
+    <script src="scripts/site.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="AgentConnect Ghana home"><img src="images/agentconnect-logo.svg" alt=""><span>AgentConnect <small>GHANA</small></span></a>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+            <nav id="primary-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="listings.html">Find a home</a></li>
+                    <li><a href="landlords.html">List a property</a></li>
+                    <li><a href="agreement.html" aria-current="page">Agreement</a></li>
+                    <li><a href="tips.html">Rental tips</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-main narrow-main">
+        <section class="page-intro">
+            <p class="eyebrow">Discuss the details together</p>
+            <h1>Rental terms summary</h1>
+            <p>Use this form to prepare a draft summary of the terms the tenant and landlord have discussed.</p>
+        </section>
+        <div class="notice-card">
+            <strong>Important</strong>
+            <p>This is an educational template, not legal advice or a substitute for a complete tenancy agreement. Both parties should read and confirm every term and seek qualified guidance if they are unsure.</p>
+        </div>
+
+        <form class="form-card" id="agreement-form">
+            <fieldset>
+                <legend>Agreed rental terms</legend>
+                <div class="form-grid">
+                    <label>Property address
+                        <input name="address" required maxlength="160" placeholder="Street, neighborhood, town">
+                    </label>
+                    <label>Monthly rent (GH₵)
+                        <input name="rent" type="number" min="1" step="1" required>
+                    </label>
+                    <label>Payment period
+                        <select name="period" required>
+                            <option value="">Choose a period</option>
+                            <option>Monthly</option>
+                            <option>Quarterly</option>
+                            <option>Yearly</option>
+                        </select>
+                    </label>
+                    <label>Tenancy duration
+                        <input name="duration" required maxlength="80" placeholder="e.g. 12 months">
+                    </label>
+                    <label>Tenancy start date
+                        <input name="startDate" type="date" required>
+                    </label>
+                </div>
+                <label>Rules and other agreed terms
+                    <textarea name="rules" rows="5" required minlength="10" maxlength="800" placeholder="Record responsibilities, utilities, repairs, notice, and any other agreed rules."></textarea>
+                </label>
+            </fieldset>
+            <fieldset>
+                <legend>People entering the agreement</legend>
+                <div class="form-grid">
+                    <label>Tenant's full name / typed signature
+                        <input name="tenant" required maxlength="100">
+                    </label>
+                    <label>Tenant's signing date
+                        <input name="tenantDate" type="date" required>
+                    </label>
+                    <label>Landlord's full name / typed signature
+                        <input name="landlord" required maxlength="100">
+                    </label>
+                    <label>Landlord's signing date
+                        <input name="landlordDate" type="date" required>
+                    </label>
+                </div>
+            </fieldset>
+            <p class="form-message" id="agreement-message" role="status"></p>
+            <button class="button button-primary" type="submit">Create terms summary</button>
+        </form>
+
+        <section class="agreement-output" id="agreement-output" aria-labelledby="agreement-output-heading" hidden>
+            <div class="results-heading">
+                <div>
+                    <p class="eyebrow">Review before printing</p>
+                    <h2 id="agreement-output-heading">Draft rental terms</h2>
+                </div>
+                <button class="button button-outline no-print" id="print-agreement" type="button">Print summary</button>
+            </div>
+            <p class="output-notice">Draft summary only. Review and agree to the complete terms before signing.</p>
+            <dl class="terms-list">
+                <div><dt>Property</dt><dd data-agreement="address"></dd></div>
+                <div><dt>Monthly rent</dt><dd data-agreement="rent"></dd></div>
+                <div><dt>Payment period</dt><dd data-agreement="period"></dd></div>
+                <div><dt>Duration</dt><dd data-agreement="duration"></dd></div>
+                <div><dt>Start date</dt><dd data-agreement="startDate"></dd></div>
+                <div><dt>Agreed rules</dt><dd data-agreement="rules"></dd></div>
+            </dl>
+            <div class="signature-grid">
+                <div><p>Tenant</p><strong data-agreement="tenant"></strong><span>Typed signature</span><span>Signed: <span data-agreement="tenantDate"></span></span></div>
+                <div><p>Landlord</p><strong data-agreement="landlord"></strong><span>Typed signature</span><span>Signed: <span data-agreement="landlordDate"></span></span></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="brand brand-footer" href="index.html"><img src="images/agentconnect-logo.svg" alt="" loading="lazy" decoding="async"><span>AgentConnect <small>GHANA</small></span></a>
+            <p>Helping agents connect with a place to call home.</p>
+            <p class="footer-meta">© <span data-current-year></span> AgentConnect Ghana · <a href="siteplan.html">Project site plan</a></p>
+        </div>
+    </footer>
+</body>
+</html>

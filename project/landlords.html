@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Share a rental property with home-seeking agents in Accra and across Ghana.">
+    <meta name="author" content="Akumani Edem">
+    <title>List a Property | AgentConnect Ghana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/agentconnect-logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/site.css">
+    <script src="scripts/site.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="AgentConnect Ghana home"><img src="images/agentconnect-logo.svg" alt=""><span>AgentConnect <small>GHANA</small></span></a>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+            <nav id="primary-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="listings.html">Find a home</a></li>
+                    <li><a href="landlords.html" aria-current="page">List a property</a></li>
+                    <li><a href="agreement.html">Agreement</a></li>
+                    <li><a href="tips.html">Rental tips</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-main narrow-main">
+        <section class="page-intro">
+            <p class="eyebrow">For property owners</p>
+            <h1>Share your property</h1>
+            <p>Give home-seekers clear information so they can decide whether to contact you.</p>
+        </section>
+        <div class="notice-card">
+            <strong>Prototype notice</strong>
+            <p>This class-project form saves a sample listing in this browser only. It does not publish an advert or send your contact details to a server.</p>
+        </div>
+        <form class="form-card" id="property-form">
+            <fieldset>
+                <legend>Property details</legend>
+                <div class="form-grid">
+                    <label>
+                        Property title
+                        <input name="title" type="text" required maxlength="70" placeholder="e.g. Bright chamber and hall">
+                    </label>
+                    <label>
+                        Property type
+                        <select name="type" required>
+                            <option value="">Choose a type</option>
+                            <option value="single-room">Single room</option>
+                            <option value="chamber-hall">Chamber and hall</option>
+                            <option value="apartment">Apartment</option>
+                            <option value="house">House</option>
+                        </select>
+                    </label>
+                    <label>
+                        Region
+                        <input name="region" type="text" required maxlength="50" value="Greater Accra">
+                    </label>
+                    <label>
+                        Town or city
+                        <input name="town" type="text" required maxlength="50" placeholder="e.g. Accra">
+                    </label>
+                    <label>
+                        Neighborhood
+                        <input name="area" type="text" required maxlength="60" placeholder="e.g. Madina">
+                    </label>
+                    <label>
+                        Monthly rent (GH₵)
+                        <input name="rent" type="number" required min="1" step="1" placeholder="Enter monthly rent">
+                    </label>
+                    <label>
+                        Number of bedrooms/rooms
+                        <input name="rooms" type="number" required min="1" max="30" step="1" value="1">
+                    </label>
+                    <label>
+                        Rent payment period
+                        <select name="period" required>
+                            <option value="">Choose a period</option>
+                            <option value="Monthly">Monthly</option>
+                            <option value="Quarterly">Quarterly</option>
+                            <option value="Yearly">Yearly</option>
+                        </select>
+                    </label>
+                </div>
+                <label>
+                    Description
+                    <textarea name="description" required minlength="20" maxlength="600" rows="5" placeholder="Describe the rooms, facilities, utilities, and viewing arrangements."></textarea>
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Contact and photographs</legend>
+                <div class="form-grid">
+                    <label>
+                        Landlord or contact full name
+                        <input name="landlord" type="text" required maxlength="80">
+                    </label>
+                    <label>
+                        Contact phone
+                        <input name="phone" type="tel" required maxlength="25" placeholder="e.g. 024 000 0000">
+                    </label>
+                </div>
+                <label>
+                    Property photographs
+                    <input id="property-photos" name="photos" type="file" accept="image/*" multiple required>
+                    <span class="field-help">Choose up to 3 images. For this browser-only demo, each image must be 500 KB or smaller, with a combined limit of 1 MB.</span>
+                </label>
+                <div class="photo-preview" id="photo-preview" aria-live="polite"></div>
+            </fieldset>
+
+            <p class="form-message" id="property-message" role="status"></p>
+            <button class="button button-primary" type="submit">Save sample listing</button>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="brand brand-footer" href="index.html"><img src="images/agentconnect-logo.svg" alt="" loading="lazy" decoding="async"><span>AgentConnect <small>GHANA</small></span></a>
+            <p>Helping agents connect with a place to call home.</p>
+            <p class="footer-meta">© <span data-current-year></span> AgentConnect Ghana · <a href="siteplan.html">Project site plan</a></p>
+        </div>
+    </footer>
+</body>
+</html>
