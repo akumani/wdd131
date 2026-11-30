@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confirmation page for a submitted product review.">
+    <meta name="author" content="Akumani Edem">
+    <title>Review Submitted | WDD 131</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/review.js" defer></script>
+    <script src="scripts/getdates.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <p class="site-title">WDD 131 | Product Reviews</p>
+    </header>
+
+    <main class="confirmation">
+        <div class="confirmation-mark" aria-hidden="true">&#10003;</div>
+        <h1>Thank you!</h1>
+        <p>Your product review has been submitted.</p>
+        <p class="review-count">Reviews completed: <strong id="reviewCount">0</strong></p>
+        <a class="submit-button" href="form.html">Submit Another Review</a>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> Akumani Edem | Ghana</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>
